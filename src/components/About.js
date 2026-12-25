@@ -38,8 +38,8 @@ const About = () => {
         </div>
         <div className="col-4">
           <img
-            src="images/mak-alamin-web-developer-wordpress-expert.jpg"
-            alt="mak-alamin-web-developer-php-wordpress-laravel-expert"
+            src="images/kazim-alamin-web-developer-wordpress-expert.jpg"
+            alt="abul-kazim-alamin-web-developer-php-wordpress-laravel-expert"
           />
         </div>
       </div>

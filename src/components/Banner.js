@@ -3,9 +3,9 @@ import Typewriter from "typewriter-effect";
 const Banner = () => {
   const typingTexts = [
     "Full Stack Web Developer",
-    "WordPress & Elementor Expert",
-    "WooCommerce Store Specialist",
+    "WordPress & WooCommerce Expert",
     "WordPress Plugin Developer",
+    "MERN Stack Developer",
     "PHP & Laravel Developer",
     "AI & Automation Enthusiast",
   ];
@@ -22,7 +22,7 @@ const Banner = () => {
       <div className="overlay p-5">
         <h3>Hi, I'm</h3>
         <h1>
-          MAK <span>Alamin</span>
+          Abul Kazim <span>Alamin</span>
         </h1>
 
         <h2>

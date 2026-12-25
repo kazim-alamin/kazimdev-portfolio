@@ -56,7 +56,10 @@ const Contact = () => {
         <h1>Contact Me</h1>
         <h2>Email</h2>
         <p>
-          <a href="mailto:makalamin012@gmail.com"> makalamin012@gmail.com </a>{" "}
+          <a href="mailto:hello.kazimdev@gmail.com">
+            {" "}
+            hello.kazimdev@gmail.com{" "}
+          </a>{" "}
           <br />
         </p>
         <br />
@@ -72,7 +75,7 @@ const Contact = () => {
 
         <p>
           <a
-            href="https://wa.me/8801739530410?text=Hi%20Mak! "
+            href="https://wa.me/8801739530410?text=Hi%20Kazim! "
             target="_blank"
             className="whatsapp-btn"
             rel="noreferrer"

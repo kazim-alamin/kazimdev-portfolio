@@ -13,10 +13,10 @@ const Header = ({ setSwapStatus, swapStatus }) => {
       <i className="fa fa-times"></i>
       <div className="mak-alamin">
         <img
-          src="images/mak-alamin-web-developer-php-laravel-wordpress-expert-react-javascript-developer.jpg"
-          alt="mak-alamin-web-developer"
+          src="images/kazim-alamin-web-developer-php-laravel-wordpress-expert-react-javascript-developer.jpg"
+          alt="kazim-alamin-web-developer"
         />
-        <h1>MAK Alamin</h1>
+        <h1>Abul Kazim Alamin</h1>
       </div>
       <nav>
         <ul>
@@ -59,7 +59,7 @@ const Header = ({ setSwapStatus, swapStatus }) => {
         </ul>
       </nav>
 
-      <div className="hire-me">
+      {/* <div className="hire-me">
         <p>Hire me on:</p>
         <p className="marketplaces">
           <a
@@ -77,7 +77,7 @@ const Header = ({ setSwapStatus, swapStatus }) => {
             <img src="/images/upwork.png" alt="mak-alamin-fiverr" />
           </a>
         </p>
-      </div>
+      </div> */}
 
       <div className="nav-footer">
         <ul>
@@ -110,7 +110,9 @@ const Header = ({ setSwapStatus, swapStatus }) => {
           </li>
         </ul>
 
-        <p className="copyright">&copy; Copyright {currentYear} | Mak Alamin</p>
+        <p className="copyright">
+          &copy; Copyright {currentYear} | Abul Kazim Alamin
+        </p>
       </div>
     </header>
   );
