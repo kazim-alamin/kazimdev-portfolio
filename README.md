@@ -1,6 +1,6 @@
-# kazim-alamin-portfolio
+# kazimdev-portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Live Website: [https://kazimdev.vercel.app](https://kazimdev.vercel.app).
 
 ## Available Scripts
 
