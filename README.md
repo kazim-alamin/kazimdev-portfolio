@@ -1,4 +1,4 @@
-# kazimdev-portfolio
+# Kazim's portfolio
 
 Live Website: [https://kazimdev.vercel.app](https://kazimdev.vercel.app).
 
