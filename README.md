@@ -1,6 +1,6 @@
 # Kazim's portfolio
 
-Live Website: [https://kazimdev.vercel.app](https://kazimdev.vercel.app).
+Live Website: <a href="https://kazimdev.vercel.app" target="_blank" rel="noopener noreferrer">https://kazimdev.vercel.app</a>
 
 ## Available Scripts
 
